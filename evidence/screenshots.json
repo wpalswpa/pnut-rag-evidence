@@ -5,7 +5,7 @@
   "sha256": "53179ffb96de3c42d2d0e4d8023f5c983c48bce58aed016164c003309a067477",
   "type": "public_demo_capture",
   "captured": "2026-11-12",
-  "service_revision": "foundshu-00122-qer",
+  "service_revision": "00122-qer",
   "data": "example_question_public_terms",
   "retouched": false
  },
@@ -15,7 +15,7 @@
   "sha256": "27a8d6b49a8a2de40e27e0c75cfa12ada3cdb4bcc093f9fc9ca1abd626e87c0c",
   "type": "public_demo_capture",
   "captured": "2026-11-12",
-  "service_revision": "foundshu-00122-qer",
+  "service_revision": "00122-qer",
   "data": "example_question_public_terms",
   "retouched": false
  },
@@ -25,7 +25,7 @@
   "sha256": "f2103837a66fdfafd739629ee36f371f41cf63041aae934749e3ca422e070390",
   "type": "public_demo_capture",
   "captured": "2026-11-12",
-  "service_revision": "foundshu-00122-qer",
+  "service_revision": "00122-qer",
   "data": "example_question_public_terms",
   "retouched": false
  },
@@ -35,7 +35,7 @@
   "sha256": "3844ad0e13403ea7ca103b20f68f77c569682bf47e4ec8f8d252e1f154109cd0",
   "type": "public_demo_capture",
   "captured": "2026-11-12",
-  "service_revision": "foundshu-00122-qer",
+  "service_revision": "00122-qer",
   "data": "example_question_public_terms",
   "retouched": false
  },
@@ -45,7 +45,7 @@
   "sha256": "ce22619bb2c4c828bf2c4a9c0101db0a4038e21f5c9e519427f42d8c550b4879",
   "type": "public_demo_capture",
   "captured": "2026-11-12",
-  "service_revision": "foundshu-00122-qer",
+  "service_revision": "00122-qer",
   "data": "example_question_public_terms",
   "retouched": false
  }
