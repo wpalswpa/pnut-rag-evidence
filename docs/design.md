@@ -21,7 +21,7 @@
 | 표 읽기 측정 | `docs/parsing-pipeline.md` | 서비스 설계서 22.32, 파싱 평가 보고서 |
 | 답의 근거 대조 측정 | `docs/answer-check.md`, `evidence/answer-check.json` | 인용 평가 요약 파일(같은 정답 세트, 해시 기록) |
 | 검색 범위 실험(다시 돌릴 수 있음) | `retrieval.py`, `examples/`, `evidence/retrieval-record.json`, `docs/provenance.md` | 2026-10-12 로컬 실행 기록 |
-| 웹 화면 | `docs/images/`, `docs/screenshots.md`, `evidence/screenshots.json` | 공개 시연판 배포 판 00122 |
+| 웹 화면과 호출 기록 그림 | `docs/images/`, `docs/screenshots.md`, `evidence/screenshots.json`, `evidence/make_mcp_figure.py` | 작성자 컴퓨터에서 띄운 최신판(2026-11-30), 호출 기록 |
 
 빼는 것: 서비스 코드 전체, 약관 PDF와 DB, 접속 주소·계정·키, 사용자 질문 기록, 사업 계획, 서비스의 옛 이름.
 
